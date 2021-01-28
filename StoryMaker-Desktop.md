@@ -24,12 +24,6 @@ Packaging app for platform darwin x64 using electron v11.1.1
 Finalizing build...
 App built to /Users/tom/Documents/build/Books On Wall Story Maker-darwin-x64 , move it wherever it makes sense for you and run the app bundle.
 ```
-## with carlo 
-```
-https://github.com/GoogleChromeLabs/carlo
-https://github.com/atabel/carlo-nativefier
-$ npx carlo-nativefier storymaker.booksonwall.art books-on-wall
-```
 
 ## with react-native-windows
 https://microsoft.github.io/react-native-windows/
