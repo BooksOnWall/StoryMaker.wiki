@@ -11,6 +11,7 @@ $ nativefier storymaker.booksonwall.art
     
 
 ```
+on mac os catalina
 ```
 tom@MiniI5 build % nativefier https://storymaker.booksonwall.art
 
@@ -28,6 +29,15 @@ App built to /Users/tom/Documents/build/Books On Wall Story Maker-darwin-x64 , m
 
 ## with react-gtk 
 https://github.com/clayrisser/react-gtk
+```
+brew install gtk3 
+```
+
+install Storymaker
+```
+git clone https://github.com/BooksOnWall/StoryMaker.git && cd StoryMaker 
+yarn add @react-gtk/binding
+```
 
 
 ## with Proton Native 
