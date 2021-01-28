@@ -11,6 +11,19 @@ $ nativefier storymaker.booksonwall.art
     
 
 ```
+```
+tom@MiniI5 build % nativefier https://storymaker.booksonwall.art
+
+Preparing Electron app...
+
+Converting icons...
+
+Packaging... This will take a few seconds, maybe minutes if the requested Electron isn't cached yet...
+Packaging app for platform darwin x64 using electron v11.1.1
+
+Finalizing build...
+App built to /Users/tom/Documents/build/Books On Wall Story Maker-darwin-x64 , move it wherever it makes sense for you and run the app bundle.
+```
 ## with carlo 
 ```
 https://github.com/GoogleChromeLabs/carlo
