@@ -43,7 +43,7 @@ https://proton-native.js.org/
 ## with react-native-desktop
 https://github.com/status-im/react-native-desktop-qt
 
-with react-gtk 
+## with react-gtk 
 https://github.com/clayrisser/react-gtk
 
 ## width Tauri
