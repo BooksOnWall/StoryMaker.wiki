@@ -52,6 +52,9 @@ https://microsoft.github.io/react-native-windows/
 ## with react-native-macos
 https://microsoft.github.io/react-native-macos/
 
+## with react-native-web
+https://github.com/necolas/react-native-web 
+
 ## with react-native-desktop
 https://github.com/status-im/react-native-desktop-qt
 
